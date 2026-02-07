@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Home",
+    "packages": "Packages",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Discover the Magic of Mount Bromo",
+    "subtitle": "Experience unforgettable adventures with tailored tour packages crafted for explorers like you",
+    "cta": "Explore Packages",
+    "ctaSecondary": "Contact Us"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Why Choose BromoBoom",
+    "tailored": {
+      "title": "Tailored Itineraries",
+      "description": "Customized tour packages designed to suit individual preferences and schedules"
+    },
+    "professional": {
+      "title": "Professional Guides & Comfortable",
+      "description": "Knowledgeable and friendly local guides ensuring safety and enriched experiences with comfortable and reliable transport options"
+    },
+    "eco": {
+      "title": "Eco-Friendly Adventures",
+      "description": "Committed to sustainable tourism by promoting responsible practices and supporting local communities"
+    }
+  },
+  "packages": {
+    "title": "Our Tour Packages",
+    "subtitle": "Choose Your Adventure",
+    "viewDetails": "View Details",
+    "bookNow": "Book Now",
+    "duration": "Duration",
+    "days": "days",
+    "nights": "nights"
+  },
+  "contact": {
+    "title": "Information & Reservation",
+    "subtitle": "Get in Touch",
+    "name": "Your Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "message": "Your Message",
+    "send": "Send Message",
+    "address": "Address",
+    "socialMedia": "Find Us on Social Media"
+  },
+  "footer": {
+    "copyright": "All rights reserved.",
+    "description": "Your trusted partner for unforgettable Mount Bromo adventures"
+  }
+}

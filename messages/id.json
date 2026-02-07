@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "packages": "Paket",
+    "about": "Tentang Kami",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "title": "Temukan Keajaiban Gunung Bromo",
+    "subtitle": "Rasakan petualangan tak terlupakan dengan paket wisata yang dirancang khusus untuk Anda",
+    "cta": "Jelajahi Paket",
+    "ctaSecondary": "Hubungi Kami"
+  },
+  "services": {
+    "title": "Layanan Kami",
+    "subtitle": "Mengapa Memilih BromoBoom",
+    "tailored": {
+      "title": "Itinerari Khusus",
+      "description": "Paket wisata yang disesuaikan dengan preferensi dan jadwal individual Anda"
+    },
+    "professional": {
+      "title": "Pemandu Profesional & Nyaman",
+      "description": "Pemandu lokal yang berpengetahuan dan ramah memastikan keamanan dan pengalaman yang diperkaya dengan opsi transportasi yang nyaman dan andal"
+    },
+    "eco": {
+      "title": "Petualangan Ramah Lingkungan",
+      "description": "Berkomitmen pada pariwisata berkelanjutan dengan mempromosikan praktik yang bertanggung jawab dan mendukung komunitas lokal"
+    }
+  },
+  "packages": {
+    "title": "Paket Wisata Kami",
+    "subtitle": "Pilih Petualangan Anda",
+    "viewDetails": "Lihat Detail",
+    "bookNow": "Pesan Sekarang",
+    "duration": "Durasi",
+    "days": "hari",
+    "nights": "malam"
+  },
+  "contact": {
+    "title": "Informasi & Reservasi",
+    "subtitle": "Hubungi Kami",
+    "name": "Nama Anda",
+    "email": "Alamat Email",
+    "phone": "Nomor Telepon",
+    "message": "Pesan Anda",
+    "send": "Kirim Pesan",
+    "address": "Alamat",
+    "socialMedia": "Temukan Kami di Media Sosial"
+  },
+  "footer": {
+    "copyright": "Hak cipta dilindungi.",
+    "description": "Mitra terpercaya Anda untuk petualangan Gunung Bromo yang tak terlupakan"
+  }
+}
